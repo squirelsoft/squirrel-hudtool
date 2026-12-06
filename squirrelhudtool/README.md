@@ -9,9 +9,9 @@ Flight Lab viewers.
 
 Steve / Soft owns tooling only — not display hardware. ISM display requirements:
 
-https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/avionics/hmi-hud.md
+https://github.com/international-squirrel-machines/fighter-jet/blob/main/avionics/hmi-hud.md
 
-Tracked as [ISM #82](https://github.com/squirelworks/international-squirrel-machines/issues/82).
+Tracked as [ISM #82](https://github.com/international-squirrel-machines/fighter-jet/issues/6).
 
 ```
 make -C squirrelhudtool

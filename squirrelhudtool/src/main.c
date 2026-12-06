@@ -22,7 +22,7 @@ static void usage(FILE *f) {
         "Soft symbology tooling for ISM fighter HUD/HMI (ISM #82). Display pages\n"
         "only; stores station flags are symbology, not weapons internals.\n"
         "Requirements note:\n"
-        "https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/avionics/hmi-hud.md\n",
+        "https://github.com/international-squirrel-machines/fighter-jet/blob/main/avionics/hmi-hud.md\n",
         f);
 }
 
